@@ -17,7 +17,7 @@
 - Varmepumpen **placeres automatisk 0,5 m vinkelret ud fra muren**, vender blæsretningen væk fra huset og forsøger at registrere nærliggende vægge.
 - Du kan altid trække i markøren eller i drejehåndtaget (`↻`) for at finjustere placering og retning.
 
-### 3. Sæt målepunkter, evt i skel (`M1`–`M4`)
+### 3. Sæt målepunkter, evt. i skel (`M1`–`M4`)
 - Klik 1 til 4 steder i skellet eller mod naboen for at placere målepunkter (`M1`–`M4`).
 - Kortet viser med det samme et farvekodet **støjkort**, sigtelinjer og en kompakt resultatlinje under kortet (f.eks. `M1: 28,6 dB` · `M2: 18,4 dB`).
 
