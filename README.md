@@ -37,8 +37,9 @@ Inde i rapporten kan du teste tiltag — f.eks. en støjskærm, mur eller et sku
 2. **Referer til punkterne i chatten:**
    Skriv i feltet under **Akustik-assistent (beta)** og referer direkte til punkterne, f.eks.:
    - `beregn 2m høj murværksmur mellem p1,p2`
-   - `hvad hvis der står et 2,2 m højt skur mellem p1 og p2?`
+   - `hvad hvis der står et 2,2 m højt skur mellem p1 og p2,p3,p4?`
    - `hvad bliver resultatet hvis varmepumpen er 5 dB mere støjsvag?`
+   - `Jeg oplever lavfrekvent støj i skel, kom med løsningsforslag?`
 3. **Deterministisk beregning og forslag:**
    Hvis der mangler oplysninger (f.eks. højde eller materiale), stiller assistenten et kort opfølgende spørgsmål. Derefter beregnes effekten deterministisk (inkl. afskærmning over fritstående mure og skure), og du får et før/efter-forslag med knappen **Anvend på rapport**.
 4. **Indtegnes på kortet og kommer med i PDF:**
