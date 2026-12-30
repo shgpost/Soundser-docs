@@ -1,6 +1,6 @@
 # Soundser - Nem støjberegning for varmepumper ved skel
 
-**Soundser** ([`soundser.dk`](https://soundser.dk)) hjælper VVS-installatører og husejere med at vurdere, om en luft-til-vand varmepumpe overholder Miljøstyrelsens vejledende støjgrænser ved skel — direkte på kortet ud fra danske matrikel- og bygningsdata.
+**Soundser** ([`soundser.dk`](https://soundser.dk)) hjælper VVS-installatører og husejere med at vurdere, om en luft-til-vand varmepumpe overholder Miljøstyrelsens vejledende støjgrænser ved skel ud fra danske matrikel- og bygningsdata.
 
 ![Soundser hovedvisning med støjkort og akustikpanel](desktop.png)
 
@@ -15,11 +15,11 @@
 ### 2. Placer varmepumpen
 - Klik tæt på den ønskede husmur på kortet.
 - Varmepumpen **placeres automatisk 0,5 m vinkelret ud fra muren**, vender blæsretningen væk fra huset og registrerer nærliggende vægge.
-- Samtidig sætter Soundser automatisk **`M1`** på det **mest støjramte punkt i skellet**. Punktet opdateres løbende, hvis du drejer pumpen eller ændrer vægge — indtil du selv flytter `M1`.
+- Samtidig sætter Soundser automatisk **`M1`** på det **mest støjramte punkt i skellet**
 - Du kan altid trække i markøren eller i drejehåndtaget (`↻`) for at finjustere placering og retning.
 
 ### 3. Tilføj flere målepunkter (`M1`–`M4`)
-- Klik på kortet for at tilføje ekstra målepunkter (`M2`–`M4`), eller træk i `M1` for at placere det manuelt.
+- Klik på skel-linjen på kortet for at tilføje ekstra målepunkter (`M2`–`M4`), eller træk i `M1` for at placere det manuelt.
 - Støjkortet og status for **Dag / Aften / Nat** opdateres med det samme under **Beregnet ved målepunkter**.
 
 ### 4. Finjuster akustik og åbn rapporten
